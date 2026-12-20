@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Comfortable co-living with great food, modern amenities and a hassle-free stay.">
+<title>Solaris Living | A Better Way to Stay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18231f;--muted:#68746e;--green:#315b49;--lime:#dce9c9;--cream:#f7f6f0;--white:#fff;--line:#e7e9e2;--orange:#e8a35b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:.04em;font-size:19px}.brand span{color:var(--green)}.navlinks{display:flex;gap:28px;color:#59655f;font-size:13px}.navlinks a:hover{color:var(--green)}.navbtn,.btn{border:0;border-radius:999px;background:var(--green);color:white;padding:13px 21px;font:600 13px "DM Sans";cursor:pointer;transition:.25s}.navbtn:hover,.btn:hover{background:#203f32;transform:translateY(-2px)}
+.hero{padding:54px 0 72px;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--orange)}h1,h2,h3,p{margin-top:0}h1{font:700 clamp(43px,6vw,68px)/1.08 "Playfair Display",serif;letter-spacing:-.04em;margin:19px 0}.hero p{color:var(--muted);line-height:1.8;max-width:480px;font-size:15px}.hero-actions{display:flex;gap:12px;align-items:center;margin-top:28px}.btn.light{background:transparent;color:var(--green);border:1px solid #cbd5ca}.hero-note{font-size:11px;color:var(--muted);margin-top:18px}.hero-art{position:relative;width:min(100%,460px);height:auto;aspect-ratio:1170 / 1280;min-height:0;margin:0 auto;border-radius:24px;overflow:hidden;background:transparent;display:block;box-shadow:0 22px 55px rgba(24,45,32,.16);border:0}.hero-building-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;display:block;transform:none}.hero-art:after{display:none}.art-tag{display:none}.art-tag small{display:none}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-25px;position:relative;z-index:3}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:0 10px 25px #253d2b08}.stat strong{display:block;color:var(--green);font-size:19px}.stat span{font-size:11px;color:var(--muted)}
+section{padding:82px 0}.section-head{text-align:center;max-width:610px;margin:0 auto 38px}.section-head h2{font:700 38px "Playfair Display";margin:12px 0}.section-head p{color:var(--muted);font-size:14px;line-height:1.7}.food{background:#fff}.tabs{display:flex;justify-content:center;gap:8px;margin-bottom:24px;flex-wrap:wrap}.tab{border:1px solid var(--line);background:#fff;border-radius:30px;padding:10px 18px;font:600 12px "DM Sans";color:var(--muted);cursor:pointer}.tab.active{background:var(--green);color:#fff;border-color:var(--green)}.food-panel{max-width:760px;margin:auto;background:var(--cream);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:20px;animation:fade .35s ease}.food-panel h3{font:600 19px "Playfair Display";margin-bottom:8px}.food-panel p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}.food-icon{font-size:26px;margin-bottom:10px}.included{display:inline-block;margin-top:18px;color:var(--green);font-size:11px;font-weight:700;letter-spacing:.05em}
+.amenities{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.amenity{background:#fff;border:1px solid var(--line);border-radius:15px;padding:21px;transition:.25s}.amenity:hover{transform:translateY(-5px);box-shadow:0 14px 28px #253d2b0c}.amenity .ico{font-size:23px;margin-bottom:15px}.amenity strong{display:block;font-size:13px;margin-bottom:5px}.amenity small{color:var(--muted);font-size:11px;line-height:1.5}
+.rent{background:#e9eee5}.rent-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:850px;margin:auto}.price-card{background:#fff;border:1px solid #dfe5dc;border-radius:18px;padding:25px;position:relative}.price-card.featured{background:var(--green);color:#fff;transform:translateY(-8px)}.price-card .type{font-size:12px;font-weight:700}.price{font:700 32px "Playfair Display";margin:18px 0 4px}.price small{font:400 12px "DM Sans";opacity:.7}.price-card p{font-size:11px;opacity:.7;margin:0 0 20px}.price-card .btn{width:100%;background:var(--lime);color:var(--green)}.price-card.featured .btn{background:#fff}
+.location{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:center}.location h2{font:700 38px "Playfair Display";margin:14px 0}.location p{color:var(--muted);font-size:14px;line-height:1.8}.mapbox{height:300px;border-radius:20px;background:linear-gradient(135deg,#dce8d9,#b8cbb8);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px}.map-embed{height:340px;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 32px #253d2b12}.map-embed iframe{width:100%;height:100%;border:0;display:block}.map-pin{font-size:38px}.mapbox strong{display:block;margin:10px 0}.mapbox span{font-size:12px;color:#52635a}
+.visit{background:var(--green);color:#fff;padding:72px 0}.visit-layout{display:grid;grid-template-columns:1fr .9fr;gap:55px;align-items:center}.visit h2{font:700 38px "Playfair Display";margin:14px 0}.visit p{color:#d5e1d7;font-size:13px;line-height:1.8;margin-bottom:22px}.visit-map{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin-top:8px;padding:17px 23px;border-radius:14px;background:#fff;color:#244b39;font-size:14px;font-weight:700;letter-spacing:.01em;box-shadow:0 10px 28px #10251a38;border:2px solid #dce9c9;transition:transform .25s,box-shadow .25s,background .25s;animation:mapPulse 2.8s infinite}.visit-map:hover{transform:translateY(-3px);background:#dce9c9;box-shadow:0 15px 34px #10251a48}.visit-map .map-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#e7f0e5;font-size:19px}.visit-map .map-copy{display:flex;flex-direction:column;gap:2px}.visit-map small{font-size:10px;font-weight:500;color:#617267}@keyframes mapPulse{0%,100%{box-shadow:0 10px 28px #10251a38,0 0 0 0 #dce9c955}50%{box-shadow:0 10px 28px #10251a38,0 0 0 7px #dce9c900}}.booking-form{background:#fff;color:var(--ink);padding:25px;border-radius:18px;display:grid;gap:9px;box-shadow:0 18px 45px #10251a30}.booking-form label{font-size:11px;font-weight:700;margin-top:5px}.booking-form input,.booking-form select{width:100%;padding:12px 13px;border:1px solid #dfe5dc;border-radius:9px;background:#fbfcf9;color:var(--ink);font:13px "DM Sans";outline:none}.booking-form input:focus,.booking-form select:focus{border-color:var(--green);box-shadow:0 0 0 3px #315b4918}.booking-form .wa-btn{margin-top:9px;background:#218c55;color:#fff;width:100%;display:flex;justify-content:center;gap:8px}.booking-form .wa-btn:hover{background:#176d41}.booking-form small{font-size:10px;color:var(--muted);line-height:1.5;text-align:center;margin-top:2px}
+.reviews{background:#fff}.review-summary{display:flex;align-items:center;justify-content:center;gap:18px;margin:-8px auto 30px;text-align:left}.review-score{font:700 42px "Playfair Display";color:var(--green)}.review-stars{color:#e5a33f;letter-spacing:3px;font-size:17px}.review-summary small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review-card{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--cream);display:flex;flex-direction:column;min-height:190px}.review-card .stars{color:#e5a33f;letter-spacing:2px;font-size:13px;margin-bottom:13px}.review-card blockquote{margin:0;color:#46534c;font:500 14px/1.7 "DM Sans";flex:1}.review-card small{color:var(--muted);font-size:10px;margin-top:15px}.reviews-cta{text-align:center;margin-top:28px}.reviews-cta .btn{display:inline-flex;align-items:center;gap:9px}
+@media(max-width:760px){.review-grid{grid-template-columns:1fr}.review-summary{justify-content:flex-start;margin-left:4px}.review-card{min-height:0}}
+
+
+.property-promo{padding:46px 0 66px;background:linear-gradient(135deg,#e9eee5,#f7f6f0)}.property-promo-inner{max-width:850px;margin:0 auto}.property-promo img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 22px 55px #152c201f}.property-promo-caption{text-align:center;color:var(--muted);font-size:12px;margin:15px 0 0}
+@media(max-width:760px){.property-promo{padding:34px 0 48px}.property-promo img{border-radius:14px}}
+
+footer{padding:25px 0;color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:35px;gap:30px}.hero-art{height:auto;min-height:0}.room{height:250px}.stats{margin-top:0}.stat{padding:14px}.stat strong{font-size:16px}.stat span{font-size:10px}section{padding:60px 0}.amenities{grid-template-columns:repeat(2,1fr)}.rent-grid{grid-template-columns:1fr;max-width:400px}.price-card.featured{transform:none}.location{grid-template-columns:1fr}.visit-layout{grid-template-columns:1fr;gap:28px}.food-panel{grid-template-columns:1fr}.section-head h2,.location h2,.visit h2{font-size:32px}.foot{flex-direction:column}}
+
+@media(max-width:760px){.hero-art{width:min(100%,460px);height:auto;aspect-ratio:1170 / 1280;border-radius:20px}.art-tag{display:none}}
+
+/* Readability refinement: slightly larger typography throughout */
+body{font-size:16px}
+.navlinks{font-size:14px}
+.navbtn,.btn{font-size:14px}
+.eyebrow{font-size:12px}
+.hero p{font-size:16px}
+.hero-note{font-size:12px}
+.stat strong{font-size:21px}
+.stat span{font-size:12px}
+.section-head h2,.location h2,.visit h2{font-size:41px}
+.section-head p,.location p{font-size:15px}
+.tab{font-size:13px}
+.food-panel h3{font-size:20px}
+.food-panel p{font-size:14px}
+.included{font-size:12px}
+.amenity strong{font-size:14px}
+.amenity small{font-size:12px}
+.price-card .type{font-size:13px}
+.price{font-size:34px}
+.price small{font-size:13px}
+.price-card p{font-size:12px}
+.visit p{font-size:14px}
+.visit-map{font-size:15px}
+.visit-map small{font-size:11px}
+.booking-form label{font-size:12px}
+.booking-form input,.booking-form select{font-size:14px}
+.booking-form small{font-size:11px}
+.review-summary small{font-size:12px}
+.review-card blockquote{font-size:15px}
+.review-card small{font-size:11px}
+.property-promo-caption{font-size:13px}
+footer{font-size:12px}
+@media(max-width:760px){
+  .section-head h2,.location h2,.visit h2{font-size:35px}
+  .hero p{font-size:15px}
+  .stat strong{font-size:18px}
+  .stat span{font-size:11px}
+  .amenity strong{font-size:13px}
+  .amenity small{font-size:11px}
+}
+
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav><a class="brand" href="#">SOLARIS <span>LIVING.</span></a><div class="navlinks"><a href="#food">Food</a><a href="#amenities">Amenities</a><a href="#rent">Rent</a><a href="#reviews">Reviews</a><a href="#location">Location</a></div><a class="navbtn" href="#visit">Book a visit ↗</a></nav>
+</header>
+<main>
+<div class="wrap">
+<section class="hero">
+<div class="reveal">
+<div class="eyebrow"><i class="dot"></i> Comfortable living, made simple</div>
+<h1>Feel at home.<br><span style="color:var(--green)">Live a little</span> better.</h1>
+<p>A welcoming stay with freshly prepared meals, thoughtful amenities and everyday comfort — all included in one simple rent.</p>
+<div class="hero-actions"><a class="btn" href="#rent">Explore rooms</a><a class="btn light" href="#amenities">What’s included</a></div>
+<div class="hero-note">No hidden amenity charges · Designed for easy everyday living</div>
+</div>
+<div class="hero-art reveal"><img class="hero-building-image" src="image.png" alt="Solaris Living premium co-living promotional visual showing the illuminated property, amenities and room options"></div>
+</section>
+<div class="stats reveal"><div class="stat"><strong>3 meals</strong><span>Thoughtful daily food options</span></div><div class="stat"><strong>24/7</strong><span>Power backup and Wi-Fi</span></div><div class="stat"><strong>All-in</strong><span>Electricity included in rent</span></div></div>
+</div>
+
+<section class="food" id="food"><div class="wrap">
+<div class="section-head reveal"><div class="eyebrow">Good food, every day</div><h2>Meals that feel like home</h2><p>Freshly prepared everyday meals, with variety through the week. Switch between meal times to see what’s included.</p></div>
+<div class="tabs reveal"><button class="tab active" data-meal="breakfast">Breakfast</button><button class="tab" data-meal="lunch">Lunch</button><button class="tab" data-meal="dinner">Dinner</button></div>
+<div class="food-panel" id="foodPanel"><div><div class="food-icon">☕</div><h3>A fresh start</h3><p>Daily tea, toast, bread, butter and jam, along with a different main breakfast option every day.</p></div><div><div class="food-icon">🥣</div><h3>Variety through the week</h3><p>Enjoy a changing breakfast selection so your mornings don’t feel repetitive.</p><span class="included">INCLUDED IN YOUR RENT</span></div></div>
+</div></section>
+<section id="amenities"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Everything you need</div><h2>Little comforts. Big difference.</h2><p>Everyday essentials and shared spaces to make your stay convenient, comfortable and enjoyable.</p></div>
+<div class="amenities">
+<div class="amenity reveal"><div class="ico">🏋️</div><strong>Fully equipped gym</strong><small>Make time for your fitness routine.</small></div>
+<div class="amenity reveal"><div class="ico">🎮</div><strong>Gaming zone</strong><small>Unwind and spend time with friends.</small></div>
+<div class="amenity reveal"><div class="ico">⚡</div><strong>24/7 power backup</strong><small>Stay connected through the day.</small></div>
+<div class="amenity reveal"><div class="ico">📶</div><strong>High-speed Wi-Fi</strong><small>For work, study and entertainment.</small></div>
+<div class="amenity reveal"><div class="ico">🧺</div><strong>Laundry facility</strong><small>One less thing to worry about.</small></div>
+<div class="amenity reveal"><div class="ico">🧹</div><strong>Daily cleaning</strong><small>Room and regular washroom cleaning.</small></div>
+<div class="amenity reveal"><div class="ico">❄️</div><strong>Floor refrigerators</strong><small>A separate refrigerator on each floor.</small></div>
+<div class="amenity reveal"><div class="ico">🚰</div><strong>Water dispensers</strong><small>Convenient drinking water on every floor.</small></div>
+</div></div></section>
+<section class="rent" id="rent"><div class="wrap"><div class="section-head reveal"><div class="eyebrow">Simple, transparent pricing</div><h2>Find your kind of space</h2><p>Choose the room option that works for you. All listed facilities and amenities are included in the rent.</p></div>
+<div class="rent-grid">
+<div class="price-card reveal"><div class="type">DOUBLE SHARING</div><div class="price">₹9,000 <small>/ month</small></div><p>Comfortable shared living.</p><a class="btn" href="#visit">Enquire now</a></div>
+<div class="price-card featured reveal"><div class="type">DOUBLE SHARING</div><div class="price">₹12,000 <small>/ month</small></div><p>Another double-sharing room option.</p><a class="btn" href="#visit">Enquire now</a></div>
+<div class="price-card reveal"><div class="type">SINGLE SHARING</div><div class="price">₹20,000 <small>/ month</small></div><p>Your own private room space.</p><a class="btn" href="#visit">Enquire now</a></div>
+</div></div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+<div class="section-head reveal"><div class="eyebrow">Resident experiences</div><h2>Good stays. Happy residents.</h2><p>See what residents appreciate about life at Solaris Living.</p></div>
+<div class="review-summary reveal"><div class="review-score">5.0</div><div><div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div><small>Google rating · 30 reviews</small></div></div>
+<div class="review-grid">
+<article class="review-card reveal"><div class="stars">★★★★★</div><blockquote>“Clean and well-designed rooms with good light and ventilation.”</blockquote><small>Google review · Rooms and cleanliness</small></article>
+<article class="review-card reveal"><div class="stars">★★★★★</div><blockquote>“The food is delicious and feels like home, especially the breakfast.”</blockquote><small>Google review · Food and dining</small></article>
+<article class="review-card reveal"><div class="stars">★★★★★</div><blockquote>“The owners are friendly, supportive, and always approachable whenever you need help.”</blockquote><small>Google review · Management and support</small></article>
+</div>
+<div class="reviews-cta reveal"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Solaris%20Living%20Premium%20CoLiving%20PG%20Hinjawadi%20Pune" target="_blank" rel="noopener">Read all Google reviews ↗</a></div>
+</div></section>
+
+<section id="location"><div class="wrap location"><div class="reveal"><div class="eyebrow">Come find us</div><h2>Your next place could be right here.</h2><p>Visit the property, explore the rooms and shared facilities, and get a feel for the space before you decide.</p><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=18.603873437178358%2C73.73045781941534" target="_blank" rel="noopener">Get directions ↗</a></div>
+<div class="map-embed reveal"><iframe title="Solaris Living location map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.3377246084315!2d73.73045781941534!3d18.603873437178358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bbffff2a319f%3A0x1b87226608d97404!2sSolaris%20Living%20%7C%20Premium%20CoLiving%20PG!5e0!3m2!1sen!2sin!4v1797794412563!5m2!1sen!2sin" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div></section>
+<section class="visit" id="visit"><div class="wrap visit-layout"><div class="visit-copy reveal"><div class="eyebrow" style="color:#dce9c9">Your new chapter starts here</div><h2>Come by. Take a look. Feel at home.</h2><p>Share a few details and we’ll help arrange your property visit. Your enquiry will open directly in WhatsApp.</p><a class="visit-map" href="https://www.google.com/maps/dir/?api=1&destination=18.603873437178358%2C73.73045781941534" target="_blank" rel="noopener"><span class="map-icon">📍</span><span class="map-copy">Get directions to Solaris Living <small>Open Google Maps · Navigate to our property</small></span><span aria-hidden="true">↗</span></a></div><form class="booking-form reveal" id="visitForm"><label for="guestName">Your name</label><input id="guestName" name="name" type="text" placeholder="Enter your full name" required><label for="guestPhone">Contact number</label><input id="guestPhone" name="phone" type="tel" inputmode="tel" pattern="[0-9+()\s-]{8,18}" placeholder="Your mobile number" required><label for="roomType">Preferred room type</label><select id="roomType" name="room" required><option value="" disabled selected>Select a room</option><option>Double sharing – ₹9,000/month</option><option>Double sharing – ₹12,000/month</option><option>Single sharing – ₹20,000/month</option></select><label for="visitDate">Preferred visiting date</label><input id="visitDate" name="date" type="date" required><button class="btn wa-btn" type="submit">Send enquiry on WhatsApp <span>↗</span></button><small>We’ll send your details to Solaris Living on WhatsApp. No payment is required.</small></form></div></section>
+</main>
+<footer><div class="wrap foot"><strong class="brand">SOLARIS <span>LIVING.</span></strong><span>Comfortable living, made simple.</span><span>© 2026 Solaris Living</span></div></footer>
+<script>
+const meals={
+ breakfast:[["☕","A fresh start","Daily tea, toast, bread, butter and jam, along with a different main breakfast option every day."],["🥣","Variety through the week","Enjoy a changing breakfast selection so your mornings don’t feel repetitive."]],
+ lunch:[["🍛","A wholesome lunch","Freshly prepared roti, sabji, dal and rice."],["🥗","Freshly prepared","A familiar, satisfying meal to keep you going through the day."]],
+ dinner:[["🍽️","Dinner is served","Daily dinner, with sweets included."],["🍗","A little extra variety","Non-vegetarian meals are served three times a week."]]
+};
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll(".tab").forEach(b=>b.classList.remove("active"));btn.classList.add("active");
+ const items=meals[btn.dataset.meal];document.getElementById("foodPanel").innerHTML=items.map((x,i)=>`<div><div class="food-icon">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p>${i===1?'<span class="included">INCLUDED IN YOUR RENT</span>':''}</div>`).join("");
+}));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+const visitDate=document.getElementById("visitDate");
+const localToday=new Date();
+const dateOffset=localToday.getTimezoneOffset();
+const today=new Date(localToday.getTime()-dateOffset*60000).toISOString().slice(0,10);
+visitDate.min=today;
+document.getElementById("visitForm").addEventListener("submit",function(event){
+ event.preventDefault();
+ if(!this.reportValidity()) return;
+ const name=document.getElementById("guestName").value.trim();
+ const phone=document.getElementById("guestPhone").value.trim();
+ const room=document.getElementById("roomType").value;
+ const date=document.getElementById("visitDate").value;
+ const formattedDate=new Date(date+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"});
+ const message=`Hello Solaris Living! I would like to enquire about a room and schedule a visit.\n\nName: ${name}\nContact number: ${phone}\nPreferred room type: ${room}\nPreferred visiting date: ${formattedDate}\n\nPlease share the availability and confirm the visit. `;
+ window.open("https://wa.me/917823897876?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");
+});
+</script>
+</body></html>
